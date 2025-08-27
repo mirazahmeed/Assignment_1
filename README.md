@@ -64,7 +64,7 @@ At the end of the day, there’s no strict “winner.”
 
 
 
-## Understanding `keyof` in TypeScript
+# Understanding `keyof` in TypeScript
 
 Honestly, the `keyof` keyword is one of those things in TypeScript that makes you go, *“Whoa, that’s actually really useful!”* The way I think about it is this: `keyof` lets you grab all the keys of an object type as a **union of string literals**. It’s like TypeScript is giving you a map of all the property names so you can use them safely elsewhere in your code.
 
